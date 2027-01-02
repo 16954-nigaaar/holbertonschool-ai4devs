@@ -1,4 +1,6 @@
 #!/usr/bin/python3
+# Program: calculate a total price
+# Expected: price times quantity
 
 def calculate_total(price, quantity):
     total = price + quantity
