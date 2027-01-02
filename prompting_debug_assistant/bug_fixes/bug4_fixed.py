@@ -1,4 +1,6 @@
 #!/usr/bin/python3
+# Fixed version of bug 4
+# Both print calls are now closed
 """Print a greeting for a given name."""
 
 

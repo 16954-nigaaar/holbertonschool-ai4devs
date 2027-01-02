@@ -1,4 +1,6 @@
 #!/usr/bin/python3
+# Fixed version of bug 5
+# Price is converted and multiplied
 """Calculate a total price."""
 
 
