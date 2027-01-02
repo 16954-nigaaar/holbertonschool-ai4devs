@@ -15,7 +15,7 @@
 - **Expected Output**: 1, 2, 3, 4, 5
 - **Actual Output**: 1, 2, 3, 4, 5 ✅
 
-## Bug 4 – bug4_fixed.py
+## Bug 4 – bug4_fixed.c
 - **Input**: "Nigar"
 - **Expected Output**: Hello, Nigar
 - **Actual Output**: Hello, Nigar ✅

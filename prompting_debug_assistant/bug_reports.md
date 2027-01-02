@@ -18,11 +18,11 @@
 - **Resolution**: AI suggestion: change the condition to `number <= end`. Manual edits: none.
 - **Lesson Learned**: Always check the first and last values of a loop.
 
-## Bug Report – bug4.py
+## Bug Report – bug4.c
 - **Summary**: The program does not run because of a syntax error.
-- **Root Cause**: Two print() calls were missing a closing parenthesis.
-- **Resolution**: AI suggestion: add the parentheses, rename `a` to `greet` and remove extra lines. Manual edits: none.
-- **Lesson Learned**: Check matching brackets and use clear function names.
+- **Root Cause**: A semicolon was missing after a printf() call.
+- **Resolution**: AI suggestion: add the missing semicolon. Manual edits: none.
+- **Lesson Learned**: Read compiler errors and check the line before them.
 
 ## Bug Report – bug5.py
 - **Summary**: The total price calculation raises TypeError.
