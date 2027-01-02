@@ -1,14 +1,15 @@
 #!/usr/bin/python3
-# Fixed version of bug 5
-# Price is converted and multiplied
-"""Calculate a total price."""
 
 
 def calculate_total(price, quantity):
-    """Return price multiplied by quantity."""
-    return float(price) * quantity
+    total = float(price) * quantity
+    return total
 
 
 price = "20"
 quantity = 5
-print("Total:", calculate_total(price, quantity))
+print("Starting calculation")
+print("Price:", price)
+print("Quantity:", quantity)
+result = calculate_total(price, quantity)
+print("Total:", result)
