@@ -10,10 +10,10 @@
 **Issue Type**: Runtime Exception.  
 **Notes**: The program attempts to divide a number by zero, causing a ZeroDivisionError.
 
-## Bug 3 - bug3.py
+## Bug 3 - bug3.js
 **Intended Behavior**: Print the numbers from 1 to 5.  
 **Issue Type**: Off-by-one Error.  
-**Notes**: The range function stops before 5, so the last number is missing.
+**Notes**: The loop condition uses < instead of <=, so it stops before 5, so the last number is missing.
 
 ## Bug 4 - bug4.py
 **Intended Behavior**: Print a greeting message with the given name.  
